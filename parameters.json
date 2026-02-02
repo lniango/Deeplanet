@@ -1,0 +1,5 @@
+{
+    "nb_dimensions": [2, 10, 20],
+    "nb_planets": 5,
+    "radius_planets": 0.1
+}
